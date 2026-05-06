@@ -1,0 +1,27 @@
+[
+  {
+    "email": "test@example.com",
+    "password": "abc123",
+    "receivedAt": "2026-01-09T14:54:13.732Z"
+  },
+  {
+    "email": "imran778380@gmail.com",
+    "password": "12345",
+    "receivedAt": "2026-01-09T14:56:30.872Z"
+  },
+  {
+    "email": "imran778380@gmail.com",
+    "password": "123456",
+    "receivedAt": "2026-01-09T15:14:30.459Z"
+  },
+  {
+    "email": "imran778380@gmail.com",
+    "password": "123456",
+    "receivedAt": "2026-01-09T15:45:21.472Z"
+  },
+  {
+    "email": "test@example.com",
+    "password": "password123",
+    "receivedAt": "2026-01-09T16:42:25.874Z"
+  }
+]

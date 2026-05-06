@@ -1,0 +1,76 @@
+═══════════════════════════════════════════════════════════════
+    HEALTH CHAT ASSISTANT - PERMANENT SETUP GUIDE
+═══════════════════════════════════════════════════════════════
+
+🚀 QUICK START (Every time you want to use the app):
+────────────────────────────────────────────────────────────────
+1. Double-click: START_CHAT.bat
+2. Wait 5 seconds for servers to start
+3. Browser opens automatically with chat app
+4. Done! Start chatting!
+
+────────────────────────────────────────────────────────────────
+
+✅ PERMANENT AUTO-START (So it runs when you boot):
+────────────────────────────────────────────────────────────────
+1. Double-click: SETUP_AUTO_START.bat
+2. Follow the prompts
+3. Restart your laptop
+4. Chat app will start automatically!
+
+────────────────────────────────────────────────────────────────
+
+📋 WHAT'S INCLUDED:
+────────────────────────────────────────────────────────────────
+✓ server-app.js       → Backend API (port 3000)
+✓ server-frontend.js  → Frontend Server (port 8000)
+✓ index.html          → Chat Interface
+✓ script.js           → Chat Logic
+✓ style.css           → Chat Styling
+✓ START_CHAT.bat      → Quick start (manual)
+✓ SETUP_AUTO_START.bat → Auto-start on boot
+
+────────────────────────────────────────────────────────────────
+
+🔧 TROUBLESHOOTING:
+────────────────────────────────────────────────────────────────
+
+Problem: Port already in use
+Solution: Restart your laptop OR close any existing cmd windows
+
+Problem: Servers not starting
+Solution: Make sure Node.js is installed (check: node --version)
+
+Problem: Chat not responding
+Solution: 
+  - Check if both windows show "Listening on http://localhost:..."
+  - Refresh browser (Ctrl+R)
+  - Check console for errors
+
+Problem: Want to disable auto-start
+Solution: Go to Startup folder and delete Health_Chat_Startup.lnk
+
+────────────────────────────────────────────────────────────────
+
+📍 LOCATIONS:
+────────────────────────────────────────────────────────────────
+App Location: c:\Users\Imran Khan\Desktop\TDP-01\
+Backend: http://localhost:3000
+Frontend: http://localhost:8000
+Startup Folder: %APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup
+
+────────────────────────────────────────────────────────────────
+
+✨ FEATURES:
+────────────────────────────────────────────────────────────────
+• 70+ health topics
+• AI-powered responses (Gemini API)
+• Context-aware suggestions
+• Location-based doctor links
+• Works on mobile & desktop
+• Auto-recovery if servers crash
+• Secure error handling
+
+════════════════════════════════════════════════════════════════
+
+Questions? Check the logs in the cmd windows or restart!

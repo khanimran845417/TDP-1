@@ -1,0 +1,148 @@
+╔═══════════════════════════════════════════════════════════════╗
+║  GEMINI API QUICK REFERENCE CARD                              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+─────────────────────────────────────────────────────────────────
+STEP 1: GET API KEY (2 minutes)
+─────────────────────────────────────────────────────────────────
+1. Go to: https://aistudio.google.com/app/apikey
+2. Click "Create API Key"
+3. Copy the key that looks like: AIza...abc123...
+
+─────────────────────────────────────────────────────────────────
+STEP 2: SET KEY & START BACKEND (1 minute)
+─────────────────────────────────────────────────────────────────
+PowerShell:
+  $env:GOOGLE_GEMINI_API_KEY = "AIza...YOUR_KEY..."
+  node server-simple.js
+
+Command Prompt:
+  set GOOGLE_GEMINI_API_KEY=AIza...YOUR_KEY...
+  node server-simple.js
+
+OR use convenience script:
+  .\start-with-gemini.ps1
+
+─────────────────────────────────────────────────────────────────
+STEP 3: USE THE APP (1 minute)
+─────────────────────────────────────────────────────────────────
+1. Open browser: http://localhost:8000
+2. Login/Register
+3. Click "Chat" in navigation
+4. Ask any health question
+5. Get AI response from Gemini!
+
+─────────────────────────────────────────────────────────────────
+TESTING YOUR SETUP
+─────────────────────────────────────────────────────────────────
+Run test script:
+  node test-gemini-api.js
+
+Expected output:
+  ✓ Gemini API is working!
+  [Sample response from Gemini]
+
+─────────────────────────────────────────────────────────────────
+BACKEND LOG MESSAGES
+─────────────────────────────────────────────────────────────────
+✓ Working:
+  [CHAT] Trying Gemini API...
+  [CHAT] Gemini API success
+
+✓ Fallback to ChatGPT:
+  [CHAT] Trying ChatGPT API...
+
+✓ Fallback to Local:
+  [CHAT] Using local knowledge...
+
+─────────────────────────────────────────────────────────────────
+TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────
+Problem: "No API key found"
+Solution: Set env var: $env:GOOGLE_GEMINI_API_KEY = "YOUR_KEY"
+
+Problem: "Invalid API key"
+Solution: Get new key from https://aistudio.google.com/app/apikey
+
+Problem: "No response"
+Solution: 
+  1. Check internet connection
+  2. Verify API key is correct
+  3. Run: node test-gemini-api.js
+
+─────────────────────────────────────────────────────────────────
+API PRIORITY ORDER
+─────────────────────────────────────────────────────────────────
+1. Gemini API (PRIMARY) ← NOW FIRST!
+2. ChatGPT API (Fallback)
+3. Local Knowledge Base (Fallback)
+
+─────────────────────────────────────────────────────────────────
+USEFUL SHORTCUTS
+─────────────────────────────────────────────────────────────────
+Test Gemini connection:
+  node test-gemini-api.js
+
+Start backend with Gemini:
+  node server-simple.js
+
+Start frontend:
+  .\start-frontend.bat
+
+Start backend interactively:
+  .\start-with-gemini.ps1
+
+─────────────────────────────────────────────────────────────────
+DOCUMENTATION FILES
+─────────────────────────────────────────────────────────────────
+• GEMINI_QUICK_START.md (Start here!)
+• GEMINI_INTEGRATION_GUIDE.md (Details)
+• SETUP_SUMMARY.md (Overview)
+• README.md (Project info)
+
+─────────────────────────────────────────────────────────────────
+IMPORTANT LINKS
+─────────────────────────────────────────────────────────────────
+API Key:    https://aistudio.google.com/app/apikey
+API Docs:   https://ai.google.dev/
+Pricing:    https://ai.google.dev/pricing
+Free Tier:  60 requests/minute
+
+─────────────────────────────────────────────────────────────────
+EXAMPLE HEALTH QUESTIONS TO TRY
+─────────────────────────────────────────────────────────────────
+• "What are benefits of drinking water?"
+• "How much sleep do I need?"
+• "Tell me about balanced nutrition"
+• "Explain CPR first aid"
+• "What causes stress and how to manage it?"
+• "Is exercise important? Why?"
+• "What should I eat for heart health?"
+
+─────────────────────────────────────────────────────────────────
+KEY FEATURES
+─────────────────────────────────────────────────────────────────
+✅ Free tier available (60 req/min)
+✅ Health-focused responses
+✅ Fast AI processing
+✅ Graceful fallback
+✅ Easy one-line setup
+✅ Works offline with local KB
+✅ Supports ChatGPT too
+
+─────────────────────────────────────────────────────────────────
+URLS & PORTS
+─────────────────────────────────────────────────────────────────
+Frontend:  http://localhost:8000
+Backend:   http://localhost:3000
+API Route: POST /api/chat
+
+─────────────────────────────────────────────────────────────────
+
+READY TO START? Read GEMINI_QUICK_START.md (2 min read)
+Then run: node server-simple.js
+Then open: http://localhost:8000
+
+Questions? Check GEMINI_INTEGRATION_GUIDE.md
+
+Happy learning! 🚀

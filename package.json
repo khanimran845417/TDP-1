@@ -1,0 +1,13 @@
+{
+  "name": "tdp-01-backend",
+  "version": "1.0.0",
+  "description": "Simple backend to receive login data for the local Health E-Learning demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
